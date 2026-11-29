@@ -14,17 +14,17 @@
     }
   },
   "filmcraft": {
-    "version": "0.20.1",
+    "version": "0.21.0",
     "hashes": {
-      "x86_64-linux": "sha256-SiWuyy6UgbZec1NSi8qeSoxTiN1V8Uhv/mRQLgi9+gI=",
-      "aarch64-linux": "sha256-SHwXUCgShd5n9odS4RVDMrCJk8la7itCceQWTsPDM2U="
+      "x86_64-linux": "sha256-NHm1QTJfDOtjU6gyKvhbbk8U/gNfMiGQkG+NPPijuaU=",
+      "aarch64-linux": "sha256-01n404onNLdqscIL954gzR+uIN3CrorpVTMOzHcNMZ8="
     }
   },
   "lightcraft": {
-    "version": "0.21.1",
+    "version": "0.22.0",
     "hashes": {
-      "x86_64-linux": "sha256-xCEtoid3oAANnrZshbeGXp6ZEfR6YCB9eFK3wGOtqKk=",
-      "aarch64-linux": "sha256-tEaBa6prxBUB6ecFxudXqFm8EDpjSK7BPoOMs3bcbiI="
+      "x86_64-linux": "sha256-/8wsk8ghpJrqXa8/4W5JJQVdBRiJgi5YqxFa7hqjgdM=",
+      "aarch64-linux": "sha256-wrAknEkjsLDJrX1dECz/E8nmaQx0m2LZZwmijeFFdE8="
     }
   },
   "pdfcraft": {
@@ -49,10 +49,10 @@
     }
   },
   "designcraft": {
-    "version": "0.21.1",
+    "version": "0.22.0",
     "hashes": {
-      "x86_64-linux": "sha256-uwj2OcoDbaDScayh8fTJvXEUFcT34IW8G/Qtex9uDAM=",
-      "aarch64-linux": "sha256-UTvvbRhMLngzDSZJC+f3xJVQTKr4j6i2FJAZKo+wPnk="
+      "x86_64-linux": "sha256-+EjUZ+RixAjcqxZtcPTBtKhHzA0pdeWTRB8D11Kn76Q=",
+      "aarch64-linux": "sha256-7c5lBK6BhGwQxKKFM83mU5/zSEz2n+dn0BHa14Ne+9k="
     }
   },
   "wordcraft": {
@@ -70,24 +70,24 @@
     }
   },
   "deckcraft": {
-    "version": "0.19.1",
+    "version": "0.20.0",
     "hashes": {
-      "x86_64-linux": "sha256-gpXQ+3lbvQx6uK6XzfCZPh5s8U2QqsNaq3i4Ftzaov4=",
-      "aarch64-linux": "sha256-VIIAuLGt95xyhgpAq+HG8tf0GJpKlHVmiHO1cy2MTwA="
+      "x86_64-linux": "sha256-VTQ/s7Lcsf/KNWI7D4Mhze5ZY57frSxmowv7qWAFjtA=",
+      "aarch64-linux": "sha256-xWyqC08YOif176AWikRvqstHhn9csVOucJ/b3C53H0Y="
     }
   },
   "cadcraft": {
-    "version": "0.20.1",
+    "version": "0.21.0",
     "hashes": {
-      "x86_64-linux": "sha256-56XSRFAP5FzKv6hcYywl7NofsDeZwxjZrVQfZbFQ548=",
-      "aarch64-linux": "sha256-nHJbnYpNKwm60GF1xRy7pPlbcYtscMPeNfqkoAfkqSE="
+      "x86_64-linux": "sha256-/0EjR48Y5afp0GeMHdkTHt5yho8r/UIB4JuJvpxcde4=",
+      "aarch64-linux": "sha256-EsiXE5i8AFR13WGL2Hy6mdrU94y5DGlDJdUu+jt2E98="
     }
   },
   "gridcraft": {
-    "version": "0.19.1",
+    "version": "0.20.0",
     "hashes": {
-      "x86_64-linux": "sha256-WxzhCtbHotOJJJ39JZAQAUqF/OGqQsYn/EzaVxZx4iE=",
-      "aarch64-linux": "sha256-8v/Msp0LfDcFP8e9Br/79OKQfLLfLk9ZPPHf0FHgvV4="
+      "x86_64-linux": "sha256-Hbv48Rp6Ovbf8rfQlBB6JuL/KlAU1fualVNwfA8dIjU=",
+      "aarch64-linux": "sha256-KERPsPCrO8blEav1PhXTj0QsU/H3fHQOotfAEt7sNK8="
     }
   }
 }
