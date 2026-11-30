@@ -42,10 +42,10 @@
     }
   },
   "figcraft": {
-    "version": "0.18.1",
+    "version": "0.19.0",
     "hashes": {
-      "x86_64-linux": "sha256-lYaULdYxuWtMVSKYjp6AITkHuAIv+vvKYko/wRrnqek=",
-      "aarch64-linux": "sha256-j92ff58OOP3venydMEmEUWd/SBo44dGEsYpd+FeZ7fc="
+      "x86_64-linux": "sha256-O/VnzbN2zKAq2BP+ewu3Vk4tFOuU/6n4f+1YjnkdW1E=",
+      "aarch64-linux": "sha256-6sAodPhcyLQyWUijqi2VS+mU2MjLWUpYU28J9X/45xY="
     }
   },
   "designcraft": {
