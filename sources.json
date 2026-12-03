@@ -7,10 +7,10 @@
     }
   },
   "vectorcraft": {
-    "version": "0.25.1",
+    "version": "0.25.2",
     "hashes": {
-      "x86_64-linux": "sha256-osuFlL1/W7rrdLObSjZVYQJ8rNuGsSdczHEhzrz3/vQ=",
-      "aarch64-linux": "sha256-ZGtuPxXYZep5w7JAb4gzjhpUDMCK4GXiR8kXe0Qyuuw="
+      "x86_64-linux": "sha256-KiDo2H95zOlrJtHt7z5e70Sq+lpoe120KXXdRGXc5Tk=",
+      "aarch64-linux": "sha256-kr2wICF4ep11eY/rgYkA01XiGpivoI020yqdXFGQNMc="
     }
   },
   "filmcraft": {
@@ -28,10 +28,10 @@
     }
   },
   "pdfcraft": {
-    "version": "0.23.1",
+    "version": "0.23.2",
     "hashes": {
-      "x86_64-linux": "sha256-OB27PkmbE30IcH+leqYsle+O9TyihqSkCMsHoMCd4jM=",
-      "aarch64-linux": "sha256-o8V5kHzg+uJH0Qc8Ilboh0sRFdEx/1uxXJyPSOmGZ3c="
+      "x86_64-linux": "sha256-jZL9p9L20MYct1PwJUVBl6X0ttD+kPps6If9Kgp6VFk=",
+      "aarch64-linux": "sha256-Zc0wug5jXL7/s6IS4gEqpT521qNbxxu93X38E0pF0eY="
     }
   },
   "effectcraft": {
