@@ -1,16 +1,16 @@
 {
   "photocraft": {
-    "version": "0.24.2",
+    "version": "0.24.3",
     "hashes": {
-      "x86_64-linux": "sha256-H8WNr6WY0K4KlO428X2s5QHDhtgF5OaE/ABs8Yo10lo=",
-      "aarch64-linux": "sha256-VYDC/aLwUlqZsDftPeQuWWhBZP8t7Hvdc6XVWacGvRk="
+      "x86_64-linux": "sha256-0bLMmcyryPljP5gt95+n0WqTEgq2txBLUlbQdAWsbLc=",
+      "aarch64-linux": "sha256-fMC7r7bMedN3y8lo6jha2ikW8BuQEPrO/NBPENUwp4s="
     }
   },
   "vectorcraft": {
-    "version": "0.25.2",
+    "version": "0.25.3",
     "hashes": {
-      "x86_64-linux": "sha256-KiDo2H95zOlrJtHt7z5e70Sq+lpoe120KXXdRGXc5Tk=",
-      "aarch64-linux": "sha256-kr2wICF4ep11eY/rgYkA01XiGpivoI020yqdXFGQNMc="
+      "x86_64-linux": "sha256-3gewiNVkW1x5t0c/FYQTd8ga3krgGG3Gw2SkfNknF0Q=",
+      "aarch64-linux": "sha256-KkgE0ezIeH+32zmqIyA3sHwZPl2wtDpSGbt7BZlgKkU="
     }
   },
   "filmcraft": {
