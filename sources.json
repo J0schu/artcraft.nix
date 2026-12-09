@@ -1,9 +1,9 @@
 {
   "photocraft": {
-    "version": "0.24.3",
+    "version": "0.24.4",
     "hashes": {
-      "x86_64-linux": "sha256-0bLMmcyryPljP5gt95+n0WqTEgq2txBLUlbQdAWsbLc=",
-      "aarch64-linux": "sha256-fMC7r7bMedN3y8lo6jha2ikW8BuQEPrO/NBPENUwp4s="
+      "x86_64-linux": "sha256-8O4VzeTKO5iCR30mtudEWQXugw6/ceLWqY9SamdKLCc=",
+      "aarch64-linux": "sha256-+oVTSsL1EVOzyOVnNpv2QyAq9cuB5hvpvuiSmJKXDlg="
     }
   },
   "vectorcraft": {
