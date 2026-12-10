@@ -56,10 +56,10 @@
     }
   },
   "wordcraft": {
-    "version": "0.20.2",
+    "version": "0.21.0",
     "hashes": {
-      "x86_64-linux": "sha256-2ToHht8YzPFyEyn7j3zm6OW1W2kYMDDi+AdYfL6n9JA=",
-      "aarch64-linux": "sha256-y8hR/VGGnuV6nT9Xe8NuoY3R5WfOi2/LqKXtgVoRe7U="
+      "x86_64-linux": "sha256-yu6rLrOOsom1VmcMVl95K62Y/+WH26BF96fCgeEH+GM=",
+      "aarch64-linux": "sha256-2N8JA6KKcayCYPcSkImY5W+kvQSHn9tuCrCeY+bd6oA="
     }
   },
   "soundcraft": {
