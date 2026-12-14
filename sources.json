@@ -21,10 +21,10 @@
     }
   },
   "lightcraft": {
-    "version": "0.22.0",
+    "version": "0.23.0",
     "hashes": {
-      "x86_64-linux": "sha256-/8wsk8ghpJrqXa8/4W5JJQVdBRiJgi5YqxFa7hqjgdM=",
-      "aarch64-linux": "sha256-wrAknEkjsLDJrX1dECz/E8nmaQx0m2LZZwmijeFFdE8="
+      "x86_64-linux": "sha256-P/ZngDNl+Shoogyjrp9x+7PeUcNvZ3z2LuqWv94SNgY=",
+      "aarch64-linux": "sha256-/rRT1rMBEfJZ6RktWheJ53tBsOM6uk/8BPc1M7jE6E0="
     }
   },
   "pdfcraft": {
