@@ -7,10 +7,10 @@
     }
   },
   "vectorcraft": {
-    "version": "0.25.3",
+    "version": "0.26.0",
     "hashes": {
-      "x86_64-linux": "sha256-3gewiNVkW1x5t0c/FYQTd8ga3krgGG3Gw2SkfNknF0Q=",
-      "aarch64-linux": "sha256-KkgE0ezIeH+32zmqIyA3sHwZPl2wtDpSGbt7BZlgKkU="
+      "x86_64-linux": "sha256-kar6p41Xpb9p0kmYHmuyqzwOR5b+J4lFaUqyzfZJxVg=",
+      "aarch64-linux": "sha256-mCk1Lx3sYX2Z4XnFW7IdZX97DOvq0sX4xarrDUwOcR4="
     }
   },
   "filmcraft": {
@@ -42,10 +42,10 @@
     }
   },
   "figcraft": {
-    "version": "0.20.0",
+    "version": "0.21.0",
     "hashes": {
-      "x86_64-linux": "sha256-7qjc0R92fsKsmjAnIcuIIo/TNB2FXJeOK4j/GX1ETAg=",
-      "aarch64-linux": "sha256-UYgp0ZeQLlmk92rG2hsS54ovsoeTwcmVIUQSs86Lx9k="
+      "x86_64-linux": "sha256-y7pC5vkXPGjnbbv7weoI4L6XNhkbh2NTrjnpbg5EHic=",
+      "aarch64-linux": "sha256-6LrAurZTzIE3OifSAMBpo1d6vuGlto0FuG8+n13+XYQ="
     }
   },
   "designcraft": {
