@@ -77,10 +77,10 @@
     }
   },
   "cadcraft": {
-    "version": "0.21.0",
+    "version": "0.22.1",
     "hashes": {
-      "x86_64-linux": "sha256-/0EjR48Y5afp0GeMHdkTHt5yho8r/UIB4JuJvpxcde4=",
-      "aarch64-linux": "sha256-EsiXE5i8AFR13WGL2Hy6mdrU94y5DGlDJdUu+jt2E98="
+      "x86_64-linux": "sha256-KbtnJT6MpeB7YIRVom6mKpLWo+8d+gBxHTZp7mtKyPs=",
+      "aarch64-linux": "sha256-MQEozG63NyBzfBG2aofqZt36PWA2n9Hlj4KmbEvgSwc="
     }
   },
   "gridcraft": {
