@@ -35,10 +35,10 @@
     }
   },
   "effectcraft": {
-    "version": "0.26.0",
+    "version": "0.27.0",
     "hashes": {
-      "x86_64-linux": "sha256-NLs6oo4HrZEGUTN7VkiNjyMeXo/GQ9pmeCeeZgeyXos=",
-      "aarch64-linux": "sha256-pI6vDUasXf9PnZVNwVCahdW0mMbEiMzEbeQAx8QJav4="
+      "x86_64-linux": "sha256-ajPzkvx0x/f+nGyUNvZ3PGAr/P0fnZdBHaKllKYesBc=",
+      "aarch64-linux": "sha256-cAb4ujaO4Y/0uYMdj+00wEwCcJa4fcYhUdGc5/btNuw="
     }
   },
   "figcraft": {
