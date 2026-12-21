@@ -7,10 +7,10 @@
     }
   },
   "vectorcraft": {
-    "version": "0.26.0",
+    "version": "0.27.0",
     "hashes": {
-      "x86_64-linux": "sha256-kar6p41Xpb9p0kmYHmuyqzwOR5b+J4lFaUqyzfZJxVg=",
-      "aarch64-linux": "sha256-mCk1Lx3sYX2Z4XnFW7IdZX97DOvq0sX4xarrDUwOcR4="
+      "x86_64-linux": "sha256-H5nN5jWGRkmxZkAFke9amK8WF6h5ZmtahfNZsJD8XyU=",
+      "aarch64-linux": "sha256-LAspHio4MpfP3co7bbEPGboUZrMQakn4JTGf1iMu7sk="
     }
   },
   "filmcraft": {
