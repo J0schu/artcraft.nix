@@ -70,10 +70,10 @@
     }
   },
   "deckcraft": {
-    "version": "0.20.0",
+    "version": "0.21.0",
     "hashes": {
-      "x86_64-linux": "sha256-VTQ/s7Lcsf/KNWI7D4Mhze5ZY57frSxmowv7qWAFjtA=",
-      "aarch64-linux": "sha256-xWyqC08YOif176AWikRvqstHhn9csVOucJ/b3C53H0Y="
+      "x86_64-linux": "sha256-62irEih+EsbS/5sqjNkoqUT2LjGHYvjMdNeQN6JM3dM=",
+      "aarch64-linux": "sha256-TgrcGax57mve2v9eHR7tiiZCkr3LIBtW5E0DvF3Te1s="
     }
   },
   "cadcraft": {
